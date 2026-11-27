@@ -12,6 +12,7 @@ body {
    line-height: 1.6
 }
 .post-body{font-family: 'Noto Sans JP','Inter', system-ui, -apple-system, sans-serif;}
+.post-body {text-spacing-trim: trim-start;}
 .site-header {
    position: sticky;
    top: 0;
