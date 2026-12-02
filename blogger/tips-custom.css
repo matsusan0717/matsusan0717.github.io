@@ -3407,7 +3407,7 @@ font-family: monospace;
   white-space: pre;
 }
 #lp-v-info a:hover #lp-v-title {
-    color: var(--accent-hover);
+    color: var(--accent-hover) !important;
     text-decoration: none;
 }
 .bcg{
