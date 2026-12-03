@@ -3132,6 +3132,7 @@ ol li {
 }
 .post-body p, .post-body li{
 	text-autospace: normal;
+	text-spacing-trim: trim-start;
 }
 @media (max-width:600px) {
 .kaerebalink-image{
